@@ -5,19 +5,25 @@ import { Icon } from "@/components/Icon";
 import { price } from "@/lib/format";
 import { ServiceCard } from "@/components/ServiceCard";
 import { Skyline } from "@/components/Skyline";
-import { buildMetadata, JsonLd, serviceLd } from "@/lib/seo";
+import { serviceFaq } from "@/lib/faq";
+import { buildMetadata, JsonLd, metaDescription, serviceLd } from "@/lib/seo";
 import { home, type Locale } from "@/i18n/locales";
+import { guide } from "@/i18n/guide";
 import { ui } from "@/i18n/ui";
+import { FaqList } from "@/components/FaqList";
 
 export const serviceMetadata = (l: Locale, s: Service) => {
   const tx = s.text[l];
-  return buildMetadata(l, { kind: "service", id: s.id }, tx.seoTitle, `${tx.short} ${tx.description}`.slice(0, 158));
+  return buildMetadata(l, { kind: "service", id: s.id }, tx.seoTitle, metaDescription(`${tx.short} ${tx.description}`));
 };
 
 export function ServiceView({ lang, s }: { lang: Locale; s: Service }) {
   const t = ui[lang];
   const tx = s.text[lang];
-  const others = services.filter((o) => o.category === s.category && o.id !== s.id).slice(0, 3);
+  // Listede bu hizmetten sonra gelen 3 komşu: böylece her hizmete başka sayfalardan bağlantı düşer
+  const same = services.filter((o) => o.category === s.category);
+  const at = same.indexOf(s);
+  const others = [...same.slice(at + 1), ...same.slice(0, at)].slice(0, 3);
 
   return (
     <>
@@ -74,6 +80,8 @@ export function ServiceView({ lang, s }: { lang: Locale; s: Service }) {
               </li>
             ))}
           </ul>
+          <h2 className="mt-10 text-xl font-semibold">{guide[lang].faqTitle}</h2>
+          <FaqList items={serviceFaq[s.id][lang]} />
         </div>
         <div className="order-1 lg:order-2">
           <div className="lg:sticky lg:top-6">

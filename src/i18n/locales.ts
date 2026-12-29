@@ -24,6 +24,15 @@ export const path = (l: Locale, slug: string) => `${home(l)}${slug}/`;
 /** Gizlilik sayfasının her dildeki adresi */
 export const privacySlug: Record<Locale, string> = { tr: "kvkk", en: "privacy", ar: "privacy", fr: "confidentialite", it: "privacy" };
 
+/** Tekne kiralama rehberinin adresi */
+export const guideSlug: Record<Locale, string> = {
+  tr: "tekne-kiralama-rehberi",
+  en: "boat-rental-guide",
+  ar: "boat-rental-guide",
+  fr: "guide-location-bateau",
+  it: "guida-noleggio-barche",
+};
+
 /** İptal ve değişiklik koşulları sayfasının adresi */
 export const policySlug: Record<Locale, string> = {
   tr: "iptal-kosullari",

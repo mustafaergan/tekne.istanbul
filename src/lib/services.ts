@@ -178,7 +178,7 @@ export const services: Service[] = [
         short: "Işıklı köprülerin altında akşam yemeği ve müzik.",
         description: "Gün batımından sonra Boğaz'ın ışıkları arasında sakin bir tur. Akşam yemeği, meze ya da sadece içecekle; tercih sizin.",
         includes: ["Özel tekne ve kaptan", "İsteğe bağlı akşam yemeği", "Müzik sistemi", "Köprüler arası rota"],
-        duration: "2–3 saat",
+        duration: "2–4 saat",
         capacity: "2–30 kişi",
       },
       en: {
@@ -188,7 +188,7 @@ export const services: Service[] = [
         short: "Dinner and music under the illuminated bridges.",
         description: "A calm cruise among the lights of the Bosphorus after sunset. With dinner, meze or just drinks; it's your choice.",
         includes: ["Private boat and captain", "Optional dinner", "Sound system", "Route between the bridges"],
-        duration: "2–3 hours",
+        duration: "2–4 hours",
         capacity: "2–30 guests",
       },
       ar: {
@@ -198,7 +198,7 @@ export const services: Service[] = [
         short: "عشاء وموسيقى تحت الجسور المضاءة.",
         description: "جولة هادئة بين أضواء البوسفور بعد غروب الشمس. مع العشاء أو المقبلات أو المشروبات فقط؛ الخيار لك.",
         includes: ["قارب خاص مع قبطان", "عشاء حسب الرغبة", "نظام صوتي", "مسار بين الجسور"],
-        duration: "٢–٣ ساعات",
+        duration: "٢–٤ ساعات",
         capacity: "٢–٣٠ شخصاً",
       },
       fr: {
@@ -208,7 +208,7 @@ export const services: Service[] = [
         short: "Dîner et musique sous les ponts illuminés.",
         description: "Une croisière tranquille parmi les lumières du Bosphore après le coucher du soleil. Avec dîner, mezzés ou simplement des boissons ; à vous de choisir.",
         includes: ["Bateau privé et capitaine", "Dîner en option", "Système audio", "Itinéraire entre les ponts"],
-        duration: "2–3 heures",
+        duration: "2–4 heures",
         capacity: "2–30 personnes",
       },
       it: {
@@ -218,7 +218,7 @@ export const services: Service[] = [
         short: "Cena e musica sotto i ponti illuminati.",
         description: "Un giro tranquillo tra le luci del Bosforo dopo il tramonto. Con cena, meze o solo bevande; scegli tu.",
         includes: ["Barca privata e capitano", "Cena su richiesta", "Impianto audio", "Percorso tra i ponti"],
-        duration: "2–3 ore",
+        duration: "2–4 ore",
         capacity: "2–30 persone",
       },
     },
@@ -300,7 +300,7 @@ export const services: Service[] = [
         short: "Eğitmen eşliğinde ya da ehliyetliyseniz kendiniz sürün.",
         description: "Yaz sezonu boyunca saatlik jet ski kiralama. Can yeleği ve kısa güvenlik bilgilendirmesi dahil.",
         includes: ["Can yeleği", "Güvenlik bilgilendirmesi", "İsteğe bağlı eğitmen", "Yakıt dahil"],
-        duration: "30 dk / 1 saat",
+        duration: "30 dk – 2 saat",
         capacity: "1–2 kişi",
       },
       en: {
@@ -310,7 +310,7 @@ export const services: Service[] = [
         short: "Ride with an instructor, or on your own if you're licensed.",
         description: "Hourly jet ski rental throughout the summer season. Life jacket and a short safety briefing included.",
         includes: ["Life jacket", "Safety briefing", "Optional instructor", "Fuel included"],
-        duration: "30 min / 1 hour",
+        duration: "30 min – 2 hours",
         capacity: "1–2 people",
       },
       ar: {
@@ -320,7 +320,7 @@ export const services: Service[] = [
         short: "قُدها مع مدرب، أو بنفسك إن كانت لديك رخصة.",
         description: "تأجير الدراجات المائية بالساعة طوال موسم الصيف. يشمل سترة النجاة وشرحاً قصيراً للسلامة.",
         includes: ["سترة نجاة", "شرح السلامة", "مدرب حسب الرغبة", "الوقود مشمول"],
-        duration: "٣٠ دقيقة / ساعة",
+        duration: "٣٠ دقيقة – ساعتان",
         capacity: "١–٢ شخص",
       },
       fr: {
@@ -330,7 +330,7 @@ export const services: Service[] = [
         short: "Avec un moniteur, ou seul si vous avez le permis.",
         description: "Location de jet ski à l'heure pendant toute la saison d'été. Gilet de sauvetage et court briefing sécurité inclus.",
         includes: ["Gilet de sauvetage", "Briefing sécurité", "Moniteur en option", "Carburant inclus"],
-        duration: "30 min / 1 heure",
+        duration: "30 min – 2 heures",
         capacity: "1–2 personnes",
       },
       it: {
@@ -340,7 +340,7 @@ export const services: Service[] = [
         short: "Con istruttore, o da solo se hai la patente.",
         description: "Noleggio di moto d'acqua a ore per tutta la stagione estiva. Giubbotto di salvataggio e breve briefing sulla sicurezza inclusi.",
         includes: ["Giubbotto di salvataggio", "Briefing sulla sicurezza", "Istruttore su richiesta", "Carburante incluso"],
-        duration: "30 min / 1 ora",
+        duration: "30 min – 2 ore",
         capacity: "1–2 persone",
       },
     },
@@ -422,7 +422,7 @@ export const services: Service[] = [
         short: "Sahil boyunca sakin bir kürek keyfi.",
         description: "Saatlik kürek teknesi ve kano kiralama. Çocuklu aileler için can yeleği dahil.",
         includes: ["Can yeleği", "Saatlik kiralama", "Çocuk yeleği", "Kısa bilgilendirme"],
-        duration: "1 saat",
+        duration: "1–3 saat",
         capacity: "1–4 kişi",
       },
       en: {
@@ -432,7 +432,7 @@ export const services: Service[] = [
         short: "A relaxing row along the shore.",
         description: "Hourly rowing boat and canoe rental. Life jackets included, also for families with children.",
         includes: ["Life jackets", "Hourly rental", "Kids' life jackets", "Short briefing"],
-        duration: "1 hour",
+        duration: "1–3 hours",
         capacity: "1–4 people",
       },
       ar: {
@@ -442,7 +442,7 @@ export const services: Service[] = [
         short: "متعة تجديف هادئة على طول الساحل.",
         description: "تأجير قوارب التجديف والكانو بالساعة. سترات النجاة مشمولة، وللعائلات مع الأطفال أيضاً.",
         includes: ["سترات نجاة", "تأجير بالساعة", "سترات للأطفال", "شرح قصير"],
-        duration: "ساعة",
+        duration: "١–٣ ساعات",
         capacity: "١–٤ أشخاص",
       },
       fr: {
@@ -452,7 +452,7 @@ export const services: Service[] = [
         short: "Une balade à la rame tranquille le long du rivage.",
         description: "Location de barque et de canoë à l'heure. Gilets de sauvetage inclus, aussi pour les familles avec enfants.",
         includes: ["Gilets de sauvetage", "Location à l'heure", "Gilets enfants", "Court briefing"],
-        duration: "1 heure",
+        duration: "1–3 heures",
         capacity: "1–4 personnes",
       },
       it: {
@@ -462,7 +462,7 @@ export const services: Service[] = [
         short: "Una tranquilla remata lungo la costa.",
         description: "Noleggio di barche a remi e canoe a ore. Giubbotti di salvataggio inclusi, anche per famiglie con bambini.",
         includes: ["Giubbotti di salvataggio", "Noleggio a ore", "Giubbotti per bambini", "Breve briefing"],
-        duration: "1 ora",
+        duration: "1–3 ore",
         capacity: "1–4 persone",
       },
     },

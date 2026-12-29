@@ -1,33 +1,75 @@
 # tekne.istanbul
 
-> tekne.istanbul, İstanbul Boğazı'nda tekne ve yat kiralamayı, özel Boğaz turlarını ve tekne bakımını tek yerde toplar. Hizmet seçilir, takvimden gün ve saat işaretlenir; uygunluk teyit edilip müşteri aranır. Tekne sahipleri için bakım ve usta bulma hizmeti de vardır.
+> tekne.istanbul, İstanbul Boğazı'nda kaptanlı tekne ve yat kiralamayı, özel Boğaz turlarını ve tekne bakımını tek yerde toplar. Hizmet seçilir, takvimden gün ve saat işaretlenir; ekip uygunluğu teyit edip müşteriyi arar.
 
-Fiyatlar sitede yazmaz; talebe göre bildirilir. Site üzerinden ödeme alınmaz. Site Türkçe, İngilizce, Arapça, Fransızca ve İtalyanca yayınlanır.
+Fiyatlar talebe göre bildirilir, site üzerinden ödeme alınmaz. Site Türkçe, İngilizce, Arapça, Fransızca ve İtalyanca yayınlanır.
 
 ## İletişim
 
 - Telefon ve WhatsApp: 0552 942 27 22 (yurt dışından +90 552 942 27 22)
 - Bölge: İstanbul Boğazı ve Prens Adaları
+- Kalkış noktaları: Kuruçeşme, Bebek, Arnavutköy, Ortaköy, Beşiktaş, Kabataş, Karaköy, İstinye, Kadıköy, Üsküdar
 
-## Kiralama, turlar ve tekne bakımı
+## Hizmetler
 
-- [Teknede evlilik teklifi](https://tekne.istanbul/evlilik-teklifi/): Boğaz'ın ortasında, sadece ikiniz için hazırlanmış bir teklif
-- [Teknede kahvaltı](https://tekne.istanbul/teknede-kahvalti/): Serpme kahvaltı eşliğinde sabah Boğaz turu
-- [Gece mehtap turu](https://tekne.istanbul/gece-mehtap-turu/): Işıklı köprülerin altında akşam yemeği ve müzik
-- [Yat ve tekne kiralama](https://tekne.istanbul/yat-kiralama/): Doğum günü, kutlama ya da iş toplantısı için saatlik tekne
-- [Jet ski kiralama](https://tekne.istanbul/jet-ski-kiralama/): Eğitmen eşliğinde ya da ehliyetliyseniz kendiniz sürün
-- [Hız motoru kiralama](https://tekne.istanbul/hiz-motoru-kiralama/): Kaptanlı sürat teknesiyle hızlı Boğaz turu ya da transfer
-- [Kürek teknesi kiralama](https://tekne.istanbul/kurek-teknesi-kiralama/): Sahil boyunca sakin bir kürek keyfi
-- [Adalar ve yüzme turu](https://tekne.istanbul/adalar-tekne-turu/): Prens Adaları'nın koylarında yüzme molalı günlük tekne turu
-- [Gün batımı turu](https://tekne.istanbul/gun-batimi-turu/): Kız Kulesi ve Sarayburnu önünde güneşi batırın
-- [Doğum günü, kına ve kutlama](https://tekne.istanbul/teknede-dogum-gunu-kina/): Doğum günü, kına, bekarlığa veda ya da şirket kutlaması teknede
-- [Tekne bakımı](https://tekne.istanbul/tekne-bakimi/): Sezon öncesi bakım, temizlik, zehirli boya, kışlama
-- [Usta bul](https://tekne.istanbul/usta-bul/): Motor, elektrik, tesisat, branda: doğru ustayı bulalım
+- [Teknede evlilik teklifi](https://tekne.istanbul/evlilik-teklifi/): Boğaz'ın ortasında, sadece ikiniz için hazırlanmış bir teklif. Süre: 2 saat, Kişi: 2–10 kişi.
+- [Teknede kahvaltı](https://tekne.istanbul/teknede-kahvalti/): Serpme kahvaltı eşliğinde sabah Boğaz turu. Süre: 3 saat, Kişi: 2–20 kişi.
+- [Gece mehtap turu](https://tekne.istanbul/gece-mehtap-turu/): Işıklı köprülerin altında akşam yemeği ve müzik. Süre: 2–4 saat, Kişi: 2–30 kişi.
+- [Yat ve tekne kiralama](https://tekne.istanbul/yat-kiralama/): Doğum günü, kutlama ya da iş toplantısı için saatlik tekne. Süre: Saatlik / günlük, Kişi: 2–50 kişi.
+- [Jet ski kiralama](https://tekne.istanbul/jet-ski-kiralama/): Eğitmen eşliğinde ya da ehliyetliyseniz kendiniz sürün. Süre: 30 dk – 2 saat, Kişi: 1–2 kişi.
+- [Hız motoru kiralama](https://tekne.istanbul/hiz-motoru-kiralama/): Kaptanlı sürat teknesiyle hızlı Boğaz turu ya da transfer. Süre: 1 saat ve üzeri, Kişi: 1–8 kişi.
+- [Kürek teknesi kiralama](https://tekne.istanbul/kurek-teknesi-kiralama/): Sahil boyunca sakin bir kürek keyfi. Süre: 1–3 saat, Kişi: 1–4 kişi.
+- [Adalar ve yüzme turu](https://tekne.istanbul/adalar-tekne-turu/): Prens Adaları'nın koylarında yüzme molalı günlük tekne turu. Süre: Tam gün (yaklaşık 8 saat), Kişi: 2–20 kişi.
+- [Gün batımı turu](https://tekne.istanbul/gun-batimi-turu/): Kız Kulesi ve Sarayburnu önünde güneşi batırın. Süre: 2–3 saat, Kişi: 2–20 kişi.
+- [Doğum günü, kına ve kutlama](https://tekne.istanbul/teknede-dogum-gunu-kina/): Doğum günü, kına, bekarlığa veda ya da şirket kutlaması teknede. Süre: 2–4 saat, Kişi: 2–50 kişi.
+- [Tekne bakımı](https://tekne.istanbul/tekne-bakimi/): Sezon öncesi bakım, temizlik, zehirli boya, kışlama.
+- [Usta bul](https://tekne.istanbul/usta-bul/): Motor, elektrik, tesisat, branda: doğru ustayı bulalım.
 
-## Koşullar
+## Rehber ve koşullar
 
+- [İstanbul'da tekne kiralama rehberi](https://tekne.istanbul/tekne-kiralama-rehberi/)
 - [İptal ve değişiklik koşulları](https://tekne.istanbul/iptal-kosullari/)
 - [KVKK aydınlatma metni](https://tekne.istanbul/kvkk/)
+
+## Sık sorulan sorular
+
+- **Rezervasyon için ödeme gerekiyor mu?** Hayır. Sitede bıraktığınız talep ön rezervasyondur. Uygunluğu teyit ettikten sonra sizi arar, fiyatı ve ödeme şeklini telefonda netleştiririz.
+- **Tekneler nereden kalkıyor?** Hizmete ve tekneye göre Kuruçeşme, Bebek, Arnavutköy, Karaköy, Kadıköy ve Üsküdar gibi Boğaz'ın iki yakasındaki iskelelerden kalkış yapılabilir. Size en yakın noktayı birlikte seçiyoruz.
+- **Tekneler kaptanlı mı?** Evet, yat ve tekne kiralamalarımızın tamamı kaptan ve mürettebatla birliktedir. Jet ski ve kürek teknesinde can yeleği ve güvenlik bilgilendirmesi verilir.
+- **Hava kötü olursa ne oluyor?** Rüzgâr veya yağış nedeniyle tur güvenli değilse sizinle birlikte yeni bir tarih belirliyoruz.
+- **Teknede evlilik teklifine neler dahil?** Size özel tekne ve kaptan, balon ve çiçek süsleme, pasta ve içecek dahil. Fotoğrafçı ve müzisyeni isterseniz ekliyoruz.
+- **Teklif ne kadar sürüyor, hangi saatte yapılabilir?** Tur yaklaşık 2 saat sürüyor. Öğleden önce, akşamüstü ya da gece ışıklarında; takvimden size uyan saati seçebilirsiniz.
+- **Teknede bizden başka misafir olur mu?** Hayır, tekne yalnızca size ayrılır. İsterseniz ailenizi ve arkadaşlarınızı da çağırabilirsiniz; toplam 10 kişiye kadar uygun.
+- **Teknede kahvaltı turu ne kadar sürüyor?** Yaklaşık 3 saat sürüyor. Sabah 08:00, 09:00 ya da 10:00'da yola çıkabilirsiniz.
+- **Kahvaltıda neler var?** Serpme kahvaltı ve sınırsız çay dahil. Doğum günü gibi bir gün kutluyorsanız pasta ve süsleme de ekletebilirsiniz.
+- **Tekneyi başka misafirlerle paylaşıyor muyuz?** Hayır, tekne tamamen size ayrılıyor. 2 kişiyle de 20 kişilik bir grupla da gelebilirsiniz.
+- **Gece Boğaz turu saat kaçta başlıyor?** 19:00 ile 22:00 arasında bir kalkış saati seçebilirsiniz. Tur en az 2 saat; isterseniz 3 ya da 4 saate uzatabilirsiniz.
+- **Akşam yemeği dahil mi?** Yemek isteğe bağlı. Akşam yemeği ya da meze ekletebilir, yalnızca içecekle de çıkabilirsiniz. Fiyatını onaydan önce söylüyoruz.
+- **Kaç kişi katılabilir?** 2 kişiden 30 kişiye kadar. Tekne yalnızca sizin grubunuza ayrılır.
+- **İstanbul'da en az kaç saatlik yat kiralanıyor?** En az 2 saat. 3, 4, 6 ya da 8 saat de seçebilirsiniz; günlük kiralama da mümkün.
+- **Yat kiralama fiyatı neye göre değişiyor?** Tekneye, süreye, kişi sayısına ve istediğiniz ek hizmetlere göre değişiyor. Talebinizi bırakın; uygun tekneyi bulup fiyatı ödeme yapmadan önce size söyleyelim.
+- **Kaptan kiralamaya dahil mi?** Evet, bütün yat ve tekneler kaptanlı. Tekneyi sizin kullanmanız gerekmiyor. 50 kişiye kadar gruplara uygun tekne buluyoruz.
+- **Ehliyetim yok, jet ski'ye binebilir miyim?** Evet, eğitmen eşliğinde binebilirsiniz. Ehliyetiniz varsa kendiniz de sürebilirsiniz.
+- **Jet ski ne kadar süreyle kiralanıyor?** 30 dakika, 1 saat ya da 2 saat seçebilirsiniz. Yakıt, can yeleği ve kısa güvenlik bilgilendirmesi dahil.
+- **Jet ski hangi mevsimde kiralanıyor?** Yaz sezonu boyunca, 10:00 ile 18:00 arasındaki başlangıç saatlerinde.
+- **Hız motorunu kendim mi kullanacağım?** Hayır, hız motorları kaptanlı. Yakıt ve can yelekleri de dahil.
+- **Hız motoruyla iki nokta arasında transfer yapılıyor mu?** Evet. Boğaz turu yapabilir ya da bir noktadan diğerine geçmek için kiralayabilirsiniz. Nereden nereye gideceğinizi not alanına yazmanız yeterli.
+- **Kaç kişi binebilir, en az ne kadar kiralanır?** 8 kişiye kadar binilebilir. En az kiralama süresi 1 saat; 2 ya da 3 saat de seçebilirsiniz.
+- **Çocuklarla kürek teknesine binilir mi?** Evet, çocuk can yeleği de veriyoruz. Yola çıkmadan önce kısa bir bilgilendirme yapılıyor.
+- **Kürek teknesi ya da kano kaç saatliğine kiralanıyor?** 1, 2 ya da 3 saat seçebilirsiniz. 4 kişiye kadar uygun.
+- **Adalar tekne turunda hangi adalara gidiliyor?** Büyükada, Heybeliada ve Burgazada'nın sakin koylarında demirliyoruz.
+- **Adalar turu ne kadar sürüyor?** Tam gün, yaklaşık 8 saat. Sabah 09:00, 10:00 ya da 11:00'de çıkıp akşamüstü dönüyoruz.
+- **Yanımızda ne getirmeliyiz, yemek var mı?** Mayonuzu getirmeniz yeterli; havlu ve can yelekleri teknede. Öğle yemeğini isterseniz ekliyoruz.
+- **Gün batımı turu saat kaçta başlıyor?** Mevsime göre değişiyor. Takvimde 16:30 ile 19:30 arasında saatler var; seçtiğiniz günün gün batımına denk gelecek şekilde birlikte netleştiriyoruz.
+- **Tur nereden geçiyor?** Kız Kulesi ve Sarayburnu önünden. Güneşin tarihi yarımadanın arkasında batışını denizden izliyorsunuz.
+- **Teknede ikram var mı?** Çay, kahve ve meşrubat dahil. Yemek, pasta, fotoğrafçı ya da müzisyen de ekletebilirsiniz.
+- **Teknede doğum günü kaç kişiyle yapılabilir?** 2 kişiden 50 kişiye kadar. Tekneyi kişi sayınıza göre seçiyoruz.
+- **Süsleme, pasta ve müziği siz mi ayarlıyorsunuz?** Evet. Tekneyi temanıza göre süslüyor; pasta, yemek, müzik sistemi ya da DJ'i ayarlıyoruz. Ek hizmetlerin fiyatını onaydan önce söylüyoruz.
+- **Kına, bekarlığa veda ya da şirket kutlaması da olur mu?** Olur. Kutlamalar 2 ile 4 saat arasında sürüyor; öğlen ya da akşam başlayan saatlerden birini seçebilirsiniz.
+- **Hangi bakım işlerini yaptırabilirim?** Periyodik bakım, zehirli boya ve cila, iç-dış temizlik, kışlama ve çekek. Listede olmayan bir işiniz varsa onu da yazabilirsiniz.
+- **Tekne bakımı için nasıl fiyat alırım?** Formda tekne tipini, boyunu, nerede olduğunu ve yapılacak işi yazın. Ustalarla görüşüp size fiyat ve tarihle dönelim.
+- **Hangi işler için tekne ustası buluyorsunuz?** Motor, elektrik ve elektronik, tesisat, branda ve döşeme, ahşap ve fiberglas işleri için.
+- **Tekne ustası bulmak için ne yapmalıyım?** İş türünü seçin, arızayı kısaca anlatın ve teknenin nerede olduğunu yazın. Uygun ustayla görüşüp size fiyat ve tarihle döneriz.
 
 ## Diğer diller
 
@@ -38,17 +80,59 @@ Fiyatlar sitede yazmaz; talebe göre bildirilir. Site üzerinden ödeme alınmaz
 
 ## English summary
 
-tekne.istanbul brings boat and yacht rental, private Bosphorus tours and boat maintenance in Istanbul together in one place. You pick a service, mark a day and time on the calendar, and the team confirms availability and calls you back. Prices are quoted on request and no payment is taken on the site. Phone and WhatsApp: +90 552 942 27 22.
+tekne.istanbul brings skippered boat and yacht rental, private Bosphorus tours and boat maintenance in Istanbul together in one place. You pick a service, mark a day and time on the calendar, and the team confirms availability and calls you back. Prices are quoted on request and no payment is taken on the site. Phone and WhatsApp: +90 552 942 27 22.
 
-- [Marriage proposal on a boat](https://tekne.istanbul/en/marriage-proposal-boat/): A proposal in the middle of the Bosphorus, prepared just for the two of you
-- [Breakfast on a boat](https://tekne.istanbul/en/breakfast-on-boat/): A morning Bosphorus cruise with a full Turkish breakfast
-- [Moonlight Bosphorus tour](https://tekne.istanbul/en/moonlight-bosphorus-tour/): Dinner and music under the illuminated bridges
-- [Yacht and boat rental](https://tekne.istanbul/en/yacht-rental/): An hourly boat for birthdays, celebrations or business meetings
-- [Jet ski rental](https://tekne.istanbul/en/jet-ski-rental/): Ride with an instructor, or on your own if you're licensed
-- [Speedboat rental](https://tekne.istanbul/en/speedboat-rental/): A fast Bosphorus tour or transfer by skippered speedboat
-- [Rowing boat rental](https://tekne.istanbul/en/rowing-boat-rental/): A relaxing row along the shore
-- [Islands and swimming tour](https://tekne.istanbul/en/princes-islands-boat-tour/): A day cruise with swimming stops in the bays of the Princes' Islands
-- [Sunset cruise](https://tekne.istanbul/en/sunset-bosphorus-cruise/): Watch the sun go down by the Maiden's Tower and Seraglio Point
-- [Birthdays, henna nights and parties](https://tekne.istanbul/en/birthday-party-boat/): A birthday, henna night, bachelor(ette) or company party on a boat
-- [Boat maintenance](https://tekne.istanbul/en/boat-maintenance/): Pre-season service, cleaning, antifouling, winterizing
-- [Find a technician](https://tekne.istanbul/en/find-boat-technician/): Engine, electrical, plumbing, canvas: let us find the right technician
+- [Marriage proposal on a boat](https://tekne.istanbul/en/marriage-proposal-boat/): A proposal in the middle of the Bosphorus, prepared just for the two of you. Duration: 2 hours, Guests: 2–10 guests.
+- [Breakfast on a boat](https://tekne.istanbul/en/breakfast-on-boat/): A morning Bosphorus cruise with a full Turkish breakfast. Duration: 3 hours, Guests: 2–20 guests.
+- [Moonlight Bosphorus tour](https://tekne.istanbul/en/moonlight-bosphorus-tour/): Dinner and music under the illuminated bridges. Duration: 2–4 hours, Guests: 2–30 guests.
+- [Yacht and boat rental](https://tekne.istanbul/en/yacht-rental/): An hourly boat for birthdays, celebrations or business meetings. Duration: Hourly / daily, Guests: 2–50 guests.
+- [Jet ski rental](https://tekne.istanbul/en/jet-ski-rental/): Ride with an instructor, or on your own if you're licensed. Duration: 30 min – 2 hours, Guests: 1–2 people.
+- [Speedboat rental](https://tekne.istanbul/en/speedboat-rental/): A fast Bosphorus tour or transfer by skippered speedboat. Duration: 1 hour or more, Guests: 1–8 people.
+- [Rowing boat rental](https://tekne.istanbul/en/rowing-boat-rental/): A relaxing row along the shore. Duration: 1–3 hours, Guests: 1–4 people.
+- [Islands and swimming tour](https://tekne.istanbul/en/princes-islands-boat-tour/): A day cruise with swimming stops in the bays of the Princes' Islands. Duration: Full day (about 8 hours), Guests: 2–20 guests.
+- [Sunset cruise](https://tekne.istanbul/en/sunset-bosphorus-cruise/): Watch the sun go down by the Maiden's Tower and Seraglio Point. Duration: 2–3 hours, Guests: 2–20 guests.
+- [Birthdays, henna nights and parties](https://tekne.istanbul/en/birthday-party-boat/): A birthday, henna night, bachelor(ette) or company party on a boat. Duration: 2–4 hours, Guests: 2–50 guests.
+- [Boat maintenance](https://tekne.istanbul/en/boat-maintenance/): Pre-season service, cleaning, antifouling, winterizing.
+- [Find a technician](https://tekne.istanbul/en/find-boat-technician/): Engine, electrical, plumbing, canvas: let us find the right technician.
+- [Guide to renting a boat in Istanbul](https://tekne.istanbul/en/boat-rental-guide/)
+- [Cancellation and change policy](https://tekne.istanbul/en/cancellation-policy/)
+
+## Frequently asked questions (English)
+
+- **Do I need to pay to book?** No. The request you send on the site is a pre-booking. Once we confirm availability we call you and agree on the price and payment method by phone.
+- **Where do the boats depart from?** Depending on the service and boat, departures are possible from piers on both sides of the Bosphorus such as Kuruçeşme, Bebek, Arnavutköy, Karaköy, Kadıköy and Üsküdar. We choose the closest point together.
+- **Do the boats come with a captain?** Yes, all yacht and boat rentals include a captain and crew. Jet ski and rowing boat rentals include life jackets and a safety briefing.
+- **What if the weather is bad?** If wind or rain makes the trip unsafe, we set a new date together with you.
+- **What is included in a marriage proposal on a boat?** A private boat with captain, balloon and flower decoration, cake and drinks. A photographer and a musician can be added if you wish.
+- **How long does it take and what time can we go?** The cruise lasts about 2 hours. You can choose a slot before noon, in the late afternoon or at night among the city lights.
+- **Will there be other guests on the boat?** No, the boat is reserved for you alone. You can invite family and friends too, up to 10 guests in total.
+- **How long is the Bosphorus breakfast cruise?** About 3 hours. You can set off at 08:00, 09:00 or 10:00 in the morning.
+- **What is served for breakfast?** A full Turkish breakfast spread with unlimited tea. If you are celebrating something, you can also add a cake and decoration.
+- **Do we share the boat with other guests?** No, the boat is yours alone, whether you are 2 people or a group of 20.
+- **What time does the Bosphorus night cruise start?** You can choose a departure between 19:00 and 22:00. The cruise is at least 2 hours and can be extended to 3 or 4.
+- **Is dinner included?** Dinner is optional. You can add dinner or meze, or go with drinks only. We tell you the price before you confirm.
+- **How many people can join?** From 2 up to 30 guests. The boat is reserved for your group only.
+- **What is the minimum time to rent a yacht in Istanbul?** 2 hours. You can also choose 3, 4, 6 or 8 hours, and daily charter is possible.
+- **What does the price of a yacht rental depend on?** The boat, the duration, the group size and any extras you want. Send a request; we find a suitable boat and tell you the price before you pay anything.
+- **Is a captain included?** Yes, every yacht and boat comes with a captain, so you don't need to sail it yourself. We find boats for groups of up to 50.
+- **Can I ride a jet ski in Istanbul without a licence?** Yes, you can ride with an instructor. If you are licensed, you can ride on your own.
+- **How long can I rent a jet ski for?** 30 minutes, 1 hour or 2 hours. Fuel, a life jacket and a short safety briefing are included.
+- **When is jet ski rental available?** Throughout the summer season, with start times between 10:00 and 18:00.
+- **Do I drive the speedboat myself?** No, speedboats come with a captain. Fuel and life jackets are included too.
+- **Can I book a speedboat transfer between two points?** Yes. You can take a Bosphorus tour or rent it just to get from one point to another. Write your route in the notes field.
+- **How many people fit and what is the minimum time?** Up to 8 people. The minimum is 1 hour; you can also choose 2 or 3 hours.
+- **Can children come on the rowing boat?** Yes, we have children's life jackets too. You get a short briefing before you set off.
+- **How long can I rent a rowing boat or canoe?** 1, 2 or 3 hours, for up to 4 people.
+- **Which islands does the Princes' Islands boat tour visit?** We anchor in the quiet bays of Büyükada, Heybeliada and Burgazada.
+- **How long is the Princes' Islands tour?** A full day, about 8 hours. We leave at 09:00, 10:00 or 11:00 and return in the late afternoon.
+- **What should we bring, and is there food?** Just bring your swimwear; towels and life jackets are on board. Lunch can be added if you wish.
+- **What time does the sunset cruise start?** It depends on the season. The calendar offers times between 16:30 and 19:30, and we settle the exact time with you to match the sunset on your day.
+- **What is the route?** Past the Maiden's Tower and Seraglio Point. You watch the sun set behind the historic peninsula from the water.
+- **Are drinks served on board?** Tea, coffee and soft drinks are included. You can also add food, a cake, a photographer or a musician.
+- **How many people can come to a birthday party on a boat?** From 2 to 50 guests. We choose the boat to fit your group.
+- **Do you arrange the decoration, cake and music?** Yes. We decorate the boat to your theme and arrange the cake, food, sound system or DJ. You get the price of extras before you confirm.
+- **Can we hold a henna night, bachelorette or company party?** Yes. Parties last between 2 and 4 hours, and you can choose a midday, afternoon or evening start.
+- **What maintenance work can I have done?** Periodic maintenance, antifouling and polishing, interior and exterior cleaning, winterizing and haul-out. If your job isn't listed, just describe it.
+- **How do I get a price for boat maintenance?** Fill in the boat type, length, location and the work needed. We talk to the technicians and come back with a price and a date.
+- **What kind of boat technicians can you find?** Engine, electrical and electronics, plumbing, canvas and upholstery, wood and fibreglass.
+- **How do I find a boat technician in Istanbul?** Choose the type of work, describe the fault briefly and tell us where the boat is. We talk to the right technician and get back to you with a price and date.

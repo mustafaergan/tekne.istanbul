@@ -38,7 +38,7 @@ export const ui: Record<Locale, Dict> = {
   tr: {
     nav: { services: "Hizmetler", care: "Bakım ve usta", call: "Ara", language: "Dil" },
     hero: {
-      kicker: "İstanbul Boğazı",
+      kicker: "İstanbul Boğazı'nda tekne kiralama",
       title: "Teknenizi seçin, tarihinizi seçin. Gerisini biz halledelim.",
       sub: "Evlilik teklifinden jet skiye, teknede kahvaltıdan gece turuna; tekne bakımı ve usta da bizden.",
       cta: "Hizmetlere bak",
@@ -90,7 +90,7 @@ export const ui: Record<Locale, Dict> = {
     wa: { hello: "Merhaba, tekne.istanbul sitesinden yazıyorum.", rent: "Merhaba, tekne kiralamak istiyorum.", float: "WhatsApp ile yazın" },
     meta: {
       title: "İstanbul Tekne Kiralama, Yat Kiralama ve Boğaz Turları | tekne.istanbul",
-      description: "İstanbul Boğazı'nda kaptanlı tekne ve yat kiralama, teknede evlilik teklifi, kahvaltı, gece mehtap turu, jet ski, hız motoru, kürek teknesi; tekne bakımı ve usta bulma. Takvimden tarih seçin.",
+      description: "İstanbul Boğazı'nda kaptanlı tekne ve yat kiralama, evlilik teklifi, kahvaltı, gün batımı ve Adalar turu, jet ski, tekne bakımı. Takvimden tarih seçin.",
     },
     privacy: {
       title: "KVKK aydınlatma metni",
@@ -116,7 +116,7 @@ export const ui: Record<Locale, Dict> = {
   en: {
     nav: { services: "Services", care: "Maintenance", call: "Call", language: "Language" },
     hero: {
-      kicker: "Istanbul Bosphorus",
+      kicker: "Boat rental on the Istanbul Bosphorus",
       title: "Pick your boat, pick your date. We'll handle the rest.",
       sub: "From marriage proposals to jet skis, breakfast cruises to moonlight tours; boat maintenance and technicians too.",
       cta: "See services",
@@ -168,7 +168,7 @@ export const ui: Record<Locale, Dict> = {
     wa: { hello: "Hello, I'm writing from the tekne.istanbul website.", rent: "Hello, I'd like to rent a boat.", float: "Message us on WhatsApp" },
     meta: {
       title: "Istanbul Boat Rental, Yacht Charter and Bosphorus Tours | tekne.istanbul",
-      description: "Skippered boat and yacht rental on the Istanbul Bosphorus: marriage proposals, breakfast cruises, moonlight tours, jet ski, speedboat and rowing boat rentals; boat maintenance and technicians. Pick a date online.",
+      description: "Boat and yacht rental with captain on the Istanbul Bosphorus: proposals, breakfast and sunset cruises, Princes' Islands, jet ski. Pick a date online.",
     },
     privacy: {
       title: "Privacy notice",
@@ -194,7 +194,7 @@ export const ui: Record<Locale, Dict> = {
   ar: {
     nav: { services: "الخدمات", care: "الصيانة", call: "اتصل", language: "اللغة" },
     hero: {
-      kicker: "مضيق البوسفور، إسطنبول",
+      kicker: "تأجير القوارب في البوسفور، إسطنبول",
       title: "اختر قاربك، اختر موعدك. ونحن نتولى الباقي.",
       sub: "من طلب الزواج إلى الدراجات المائية، ومن الفطور على القارب إلى جولة ضوء القمر؛ وصيانة القوارب والفنيين أيضاً.",
       cta: "تصفح الخدمات",
@@ -246,7 +246,7 @@ export const ui: Record<Locale, Dict> = {
     wa: { hello: "مرحباً، أكتب إليكم من موقع tekne.istanbul.", rent: "مرحباً، أرغب في استئجار قارب.", float: "راسلنا على واتساب" },
     meta: {
       title: "تأجير القوارب واليخوت وجولات البوسفور في إسطنبول | tekne.istanbul",
-      description: "تأجير قوارب ويخوت مع قبطان في مضيق البوسفور بإسطنبول: طلب الزواج، الفطور على القارب، جولة ضوء القمر، الدراجات المائية والقوارب السريعة وقوارب التجديف؛ صيانة القوارب والفنيون. اختر موعدك عبر الإنترنت.",
+      description: "تأجير قوارب ويخوت مع قبطان في البوسفور بإسطنبول: طلب الزواج، الفطور، جولة الغروب، جزر الأميرات، الجت سكي. اختر موعدك عبر الإنترنت.",
     },
     privacy: {
       title: "إشعار الخصوصية",
@@ -272,7 +272,7 @@ export const ui: Record<Locale, Dict> = {
   fr: {
     nav: { services: "Services", care: "Entretien", call: "Appeler", language: "Langue" },
     hero: {
-      kicker: "Bosphore, Istanbul",
+      kicker: "Location de bateau sur le Bosphore, Istanbul",
       title: "Choisissez votre bateau et votre date. On s'occupe du reste.",
       sub: "De la demande en mariage au jet ski, du petit-déjeuner à bord à la croisière au clair de lune ; entretien de bateaux et techniciens aussi.",
       cta: "Voir les services",
@@ -324,7 +324,7 @@ export const ui: Record<Locale, Dict> = {
     wa: { hello: "Bonjour, je vous écris depuis le site tekne.istanbul.", rent: "Bonjour, je souhaite louer un bateau.", float: "Écrivez-nous sur WhatsApp" },
     meta: {
       title: "Location de bateau et yacht à Istanbul, croisières sur le Bosphore | tekne.istanbul",
-      description: "Location de bateaux et yachts avec skipper sur le Bosphore à Istanbul : demande en mariage, petit-déjeuner à bord, croisière au clair de lune, jet ski, bateau rapide, barque ; entretien et techniciens. Choisissez votre date en ligne.",
+      description: "Location de bateaux et yachts avec skipper sur le Bosphore : demande en mariage, petit-déjeuner, coucher de soleil, îles des Princes. Réservez en ligne.",
     },
     privacy: {
       title: "Politique de confidentialité",
@@ -350,7 +350,7 @@ export const ui: Record<Locale, Dict> = {
   it: {
     nav: { services: "Servizi", care: "Manutenzione", call: "Chiama", language: "Lingua" },
     hero: {
-      kicker: "Bosforo, Istanbul",
+      kicker: "Noleggio barche sul Bosforo, Istanbul",
       title: "Scegli la barca, scegli la data. Al resto pensiamo noi.",
       sub: "Dalla proposta di matrimonio alla moto d'acqua, dalla colazione in barca al tour al chiaro di luna; anche manutenzione e tecnici nautici.",
       cta: "Vedi i servizi",
@@ -402,7 +402,7 @@ export const ui: Record<Locale, Dict> = {
     wa: { hello: "Ciao, vi scrivo dal sito tekne.istanbul.", rent: "Ciao, vorrei noleggiare una barca.", float: "Scrivici su WhatsApp" },
     meta: {
       title: "Noleggio barche e yacht a Istanbul, tour sul Bosforo | tekne.istanbul",
-      description: "Noleggio di barche e yacht con skipper sul Bosforo a Istanbul: proposta di matrimonio, colazione in barca, tour al chiaro di luna, moto d'acqua, motoscafo e barca a remi; manutenzione e tecnici. Scegli la data online.",
+      description: "Noleggio di barche e yacht con skipper sul Bosforo: proposta di matrimonio, colazione, tramonto, Isole dei Principi, moto d'acqua. Scegli la data online.",
     },
     privacy: {
       title: "Informativa sulla privacy",

@@ -5,7 +5,9 @@ import { CallbackForm } from "@/components/BookingPanel";
 import { phoneFor, site, waLink } from "@/lib/site";
 import { WaIcon } from "@/components/Icon";
 import { Gulls, Skyline } from "@/components/Skyline";
-import { businessLd, buildMetadata, JsonLd } from "@/lib/seo";
+import { FaqList } from "@/components/FaqList";
+import { guide } from "@/i18n/guide";
+import { businessLd, buildMetadata, JsonLd, pagePath } from "@/lib/seo";
 import type { Locale } from "@/i18n/locales";
 import { ui } from "@/i18n/ui";
 
@@ -80,20 +82,13 @@ export function HomeView({ lang }: { lang: Locale }) {
               {p}
             </p>
           ))}
+          <Link href={pagePath(lang, { kind: "guide" })} className="mt-4 inline-block font-semibold text-sea-700 hover:underline">
+            {guide[lang].link}
+          </Link>
         </div>
         <div>
           <h2 className="text-2xl font-bold">{t.faq.title}</h2>
-          <div className="mt-4 divide-y divide-line rounded-2xl border border-line bg-white">
-            {t.faq.items.map(([q, a]) => (
-              <details key={q} className="group px-5 py-4">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
-                  {q}
-                  <span className="text-sea-700 transition group-open:rotate-45">+</span>
-                </summary>
-                <p className="mt-2 text-dim">{a}</p>
-              </details>
-            ))}
-          </div>
+          <FaqList items={t.faq.items} />
         </div>
       </section>
     </>

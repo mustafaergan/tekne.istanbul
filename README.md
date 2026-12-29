@@ -12,6 +12,9 @@ Next.js statik site (`out/`) + formlar için küçük bir PHP API + MySQL.
 | Arayüz metinleri, SSS, gizlilik metni (5 dil) | `src/i18n/ui.ts` |
 | Diller ve adres kuralları | `src/i18n/locales.ts`, `src/app/[[...p]]/route-map.ts` |
 | SEO: meta, hreflang, JSON-LD | `src/lib/seo.tsx`, `src/app/sitemap.ts` |
+| Hizmet soru-cevapları (5 dil) | `src/lib/faq.ts` |
+| Tekne kiralama rehberi (5 dil) | `src/i18n/guide.ts`, `src/views/GuideView.tsx` |
+| `/llms.txt` (yapay zekâ özeti, veriden üretilir) | `src/app/llms.txt/route.ts` |
 | Paylaşım görseli | `public/og.png` (üretmek için `node scripts/og.mjs`) |
 | Takvim ve formlar | `src/components/BookingPanel.tsx`, `Calendar.tsx` |
 | Form API'si | `public/api/talep.php` (ortak kod: `public/api/lib.php`) |
